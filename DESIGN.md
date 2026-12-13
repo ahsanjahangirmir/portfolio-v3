@@ -49,3 +49,9 @@ The placeholder concept studies and their case pages are gone. Eight real produc
 - Contact: a four-cell row under the footer headline (email, Calendly, GitHub, LinkedIn). JSON-LD Person lists GitHub and LinkedIn in sameAs; an ItemList describes the work.
 - Copy: the hero line stays. Meta lines now carry facts ("Now building Midas and Synopt", "1,050 points. One system."), and the about paragraphs cite real products.
 - Accessory cut this pass: the decorative particle-sphere artwork on project covers (real imagery replaces it).
+
+# Type moves up (2026-12-13)
+- Featured tiles are now Midas and Type. Synopt takes Type's old place in the index, between Circle and Quran.
+- Type's cover is recaptured from its redesigned product page (the keycap ring around the app icon). Its tile copy is shortened to a one-line summary, with the detail drawn from the live site.
+- The share card's product line follows the new order.
+- Copy follows the pair: the hero meta reads "Now building Midas and Type", the site and 404 descriptions name Type second, and the about paragraph cites Type's plain Markdown files in place of Synopt. Synopt stays in the capabilities row as the usage-analytics example.
