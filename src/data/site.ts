@@ -1,9 +1,9 @@
 import type { ImageMetadata } from 'astro';
 import midas from '../assets/work/midas.webp';
-import synopt from '../assets/work/synopt.webp';
+import type_ from '../assets/work/type.webp';
 import taperlark from '../assets/work/taperlark.webp';
 import circle from '../assets/work/circle.webp';
-import type_ from '../assets/work/type.webp';
+import synopt from '../assets/work/synopt.webp';
 import quran from '../assets/work/quran.webp';
 import clumsy from '../assets/work/clumsy.webp';
 import tenfour from '../assets/work/tenfour.webp';
@@ -13,7 +13,7 @@ export const site = {
   name: 'Ahsan Jahangir Mir', initials: 'ajm', role: 'Data & product engineer',
   email: 'ahsanjahangirmir@gmail.com',
   url: 'https://ahsanjahangirmir.github.io/portfolio-v3/',
-  description: 'Ahsan Jahangir Mir is a data and product engineer. Native Mac and iPhone apps, browser tools and the data underneath them: Midas, Synopt, Taperlark, Circle and more.',
+  description: 'Ahsan Jahangir Mir is a data and product engineer. Native Mac and iPhone apps, browser tools and the data underneath them: Midas, Type, Taperlark, Circle and more.',
   links: {
     github: 'https://github.com/ahsanjahangirmir',
     linkedin: 'https://www.linkedin.com/in/ahsanjahangirmir/',
@@ -41,12 +41,12 @@ export const projects: Project[] = [
     image: midas, alt: 'Midas product page: the headline “Every rupee, accounted for.” beside a large brushed-metal M on black.',
   },
   {
-    slug: 'synopt', title: 'Synopt', url: 'https://synopt.dev/', domain: 'synopt.dev',
-    category: 'AI tooling analytics', platform: 'macOS agent and web', status: 'Early access', featured: true,
-    summary: 'How your team really uses AI coding tools.',
-    detail: 'Who adopted Claude Code, Codex CLI or Cursor, what it costs, and whether a secret slipped into a prompt. An open-source macOS agent reads local telemetry; the dashboard runs hosted or self-hosted.',
-    stack: ['Apache-2.0 agent', 'Self-hostable', 'On-device secret scan'],
-    image: synopt, alt: 'Synopt product page: the headline “See how your team really uses Claude Code, Codex CLI and Cursor” beside a sample usage dashboard.',
+    slug: 'type', title: 'Type', url: 'https://type-product-page.vercel.app/', domain: 'type-product-page.vercel.app',
+    category: 'Writing', platform: 'macOS', status: 'Open source', featured: true,
+    summary: 'A calm, native Markdown writing app.',
+    detail: 'Notebooks are folders and pages are plain Markdown files, shown without the symbols. Eight themes, boards, diagrams and outlines, built natively in SwiftUI and AppKit.',
+    stack: ['SwiftUI', 'AppKit'],
+    image: type_, alt: 'Type product page: the serif headline “Room to write.” beside the Type app icon, ringed by floating keyboard keys.',
   },
   {
     slug: 'taperlark', title: 'Taperlark', url: 'https://taperlark.com/', domain: 'taperlark.com',
@@ -65,12 +65,12 @@ export const projects: Project[] = [
     image: circle, alt: 'Circle product page: the headline “Bubble sheets, marked.” beside a scanned answer sheet with graded bubbles.',
   },
   {
-    slug: 'type', title: 'Type', url: 'https://type-product-page.vercel.app/', domain: 'type-product-page.vercel.app',
-    category: 'Writing', platform: 'macOS', status: 'Open source',
-    summary: 'A calm Markdown writing app for macOS 26. Pages are plain files; the editor never shows the syntax.',
-    detail: 'Built natively in SwiftUI and AppKit.',
-    stack: ['SwiftUI', 'AppKit'],
-    image: type_, alt: 'Type product page: the serif headline “Room to write.” above floating windows of the writing app.',
+    slug: 'synopt', title: 'Synopt', url: 'https://synopt.dev/', domain: 'synopt.dev',
+    category: 'AI tooling analytics', platform: 'macOS agent and web', status: 'Early access',
+    summary: 'How your team really uses AI coding tools.',
+    detail: 'Who adopted Claude Code, Codex CLI or Cursor, what it costs, and whether a secret slipped into a prompt. An open-source macOS agent reads local telemetry; the dashboard runs hosted or self-hosted.',
+    stack: ['Apache-2.0 agent', 'Self-hostable', 'On-device secret scan'],
+    image: synopt, alt: 'Synopt product page: the headline “See how your team really uses Claude Code, Codex CLI and Cursor” beside a sample usage dashboard.',
   },
   {
     slug: 'quran', title: 'Quran', url: 'https://read-the-quran.vercel.app/', domain: 'read-the-quran.vercel.app',

@@ -12,7 +12,7 @@ const works = {
 <Base title="Data into direction" description={site.description}>
 <script type="application/ld+json" set:html={JSON.stringify(works)}/>
 <section class="hero wrap">
-<div class="hero-meta"><span class="meta"><span class="status-dot"></span> NOW BUILDING MIDAS AND SYNOPT</span><span class="meta hero-side-note">MAC, IPHONE AND THE WEB</span></div>
+<div class="hero-meta"><span class="meta"><span class="status-dot"></span> NOW BUILDING MIDAS AND TYPE</span><span class="meta hero-side-note">MAC, IPHONE AND THE WEB</span></div>
 <div class="hero-grid">
 <div class="hero-copy"><h1><span class="hero-line"><span>I turn data</span></span><span class="hero-line"><span>into <em>direction.</em></span></span><span class="hero-line"><span>And ideas</span></span><span class="hero-line"><span>into <em>products.</em></span></span></h1></div>
 <div class="signal-stage">
@@ -35,5 +35,5 @@ const works = {
 <div class="index-preview" aria-hidden="true">{index.map(project => <Image src={project.image} alt="" data-slug={project.slug} widths={[640]} sizes="420px" loading="lazy"/>)}</div>
 </div>
 </section>
-<section id="about" class="about wrap" aria-labelledby="about-title"><div class="about-label meta"><span class="status-dot orange"></span> THE WAY I THINK</div><div class="about-content"><h2 id="about-title">The best products have<br/>good systems underneath.<br/><span>I work on both.</span></h2><div class="about-text"><p>I’m interested in the space between a reliable data pipeline and a product someone reaches for every day. Midas keeps a whole financial history on the phone in your pocket. Synopt turns raw tool telemetry into three plain answers for an engineering lead.</p><p>My approach is to understand the problem, make the complex parts clear, and build the smallest useful thing. Then I learn from what happens next and ship again.</p></div><div class="capabilities">{capabilities.map(([title,body])=><div><h3>{title}</h3><p>{body}</p></div>)}</div></div></section>
+<section id="about" class="about wrap" aria-labelledby="about-title"><div class="about-label meta"><span class="status-dot orange"></span> THE WAY I THINK</div><div class="about-content"><h2 id="about-title">The best products have<br/>good systems underneath.<br/><span>I work on both.</span></h2><div class="about-text"><p>I’m interested in the space between a reliable data pipeline and a product someone reaches for every day. Midas keeps a whole financial history on the phone in your pocket. Type keeps every page a plain Markdown file you own, and hides the syntax while you write.</p><p>My approach is to understand the problem, make the complex parts clear, and build the smallest useful thing. Then I learn from what happens next and ship again.</p></div><div class="capabilities">{capabilities.map(([title,body])=><div><h3>{title}</h3><p>{body}</p></div>)}</div></div></section>
 </Base>
